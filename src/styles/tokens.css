@@ -1,0 +1,65 @@
+/* ==========================================================================
+ * PEST BUSTERS — Design System Tokens
+ * All colors, radii, spacing, shadows, and typography scale values live here.
+ * Components must consume these custom properties rather than hardcoded hexes.
+ * ========================================================================== */
+
+:root {
+  /* Brand / Dark Green */
+  --color-forest: #164234;
+  --color-forest-dark: #103227;
+  --color-forest-border: #255847;
+  --color-forest-text-muted: #c2d4cc;
+
+  /* Accent / CTA Green */
+  --color-emerald: #2e7d5b;
+  --color-emerald-hover: #246549;
+  --color-emerald-tint: #eaf2ee;
+
+  /* Neutrals */
+  --color-white: #ffffff;
+  --color-surface: #f4f6f5;
+  --color-surface-subtle: #eff3f1;
+  --color-border: #e2e8e5;
+  --color-border-strong: #c9d4cf;
+  --color-charcoal: #181f1c;
+  --color-charcoal-border: #2a3530;
+  --color-charcoal-muted: #b3beb9;
+
+  /* Typography Colors */
+  --color-text: #111827;
+  --color-text-muted: #52605a;
+  --color-text-inverse: #ffffff;
+
+  /* Status / Feedback */
+  --color-danger: #9f2d2d;
+  --color-danger-bg: #fdf2f2;
+  --color-danger-border: #f1c8c8;
+  --color-warning-bg: #f6f4ec;
+  --color-warning-border: #e0d9c1;
+  --color-warning-text: #594b1e;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  /* Layout */
+  --container-width: 85%;
+  --container-width-narrow: 80%;
+  --header-height: 72px;
+
+  /* Elevation (single-level discipline) */
+  --shadow-card: 0 1px 2px rgba(17, 24, 39, 0.04);
+  --shadow-card-hover: 0 6px 18px rgba(16, 50, 39, 0.08);
+  --shadow-floating: 0 8px 24px rgba(16, 50, 39, 0.18);
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Motion */
+  --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 160ms;
+  --duration-normal: 220ms;
+}

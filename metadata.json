@@ -1,0 +1,6 @@
+{
+  "name": "PEST BUSTERS",
+  "description": "Professional pest control, fumigation, sofa, mattress, and carpet cleaning services for homes and businesses across Nairobi and Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
