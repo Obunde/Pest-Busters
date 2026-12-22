@@ -8,6 +8,7 @@
  */
 export interface NextExportConfig {
   output: 'export';
+  basePath: string;
   trailingSlash: boolean;
   images: {
     unoptimized: boolean;
@@ -17,6 +18,7 @@ export interface NextExportConfig {
 
 const nextConfig: NextExportConfig = {
   output: 'export',
+  basePath: '/Pest-Busters',
   trailingSlash: true,
   images: {
     unoptimized: true,
