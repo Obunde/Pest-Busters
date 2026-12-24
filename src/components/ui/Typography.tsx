@@ -13,7 +13,7 @@ export function DisplayHeading({
 }: HeadingProps) {
   return (
     <h1
-      className={`text-[clamp(2.25rem,4.2vw,3.5rem)] font-bold leading-[1.08] tracking-[-0.03em] ${
+      className={`break-words text-[clamp(2rem,4.2vw,3.5rem)] font-bold leading-[1.08] tracking-[-0.03em] ${
         inverse ? 'text-[var(--color-text-inverse)]' : 'text-[var(--color-text)]'
       } ${className}`}
       {...props}
@@ -31,7 +31,7 @@ export function SectionHeading({
 }: HeadingProps) {
   return (
     <h2
-      className={`text-[clamp(1.75rem,3vw,2.35rem)] font-bold leading-[1.15] tracking-[-0.025em] ${
+      className={`break-words text-[clamp(1.65rem,3vw,2.35rem)] font-bold leading-[1.15] tracking-[-0.025em] ${
         inverse ? 'text-[var(--color-text-inverse)]' : 'text-[var(--color-text)]'
       } ${className}`}
       {...props}

@@ -9,9 +9,9 @@ export interface PricingTableProps {
 
 export function PricingTable({ items, caption }: PricingTableProps) {
   return (
-    <div className="overflow-hidden rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-white)] shadow-[var(--shadow-card)]">
-      <div className="overflow-x-auto">
-        <table className="w-full min-w-[640px] border-collapse text-left">
+    <div className="w-full max-w-full min-w-0 overflow-hidden rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-white)] shadow-[var(--shadow-card)]">
+      <div className="w-full max-w-full overflow-x-auto">
+        <table className="w-full min-w-[600px] border-collapse text-left">
           {caption ? (
             <caption className="sr-only">{caption}</caption>
           ) : null}

@@ -39,7 +39,7 @@ export function ContactPage() {
         <Container className="py-16 lg:py-20">
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
             {/* Progressive Instant Quote Form */}
-            <div className="lg:col-span-7">
+            <div className="min-w-0 lg:col-span-7">
               <InstantQuoteForm
                 key={`${initialParams.service}-${initialParams.propertyType}-${initialParams.notes}`}
                 initialService={initialParams.service}
@@ -49,8 +49,8 @@ export function ContactPage() {
             </div>
 
             {/* Direct Contact Sidebar */}
-            <aside className="space-y-6 lg:col-span-5">
-              <div className="rounded-[var(--radius-lg)] border border-[var(--color-forest-border)] bg-[var(--color-forest)] p-7 text-[var(--color-white)]">
+            <aside className="min-w-0 space-y-6 lg:col-span-5">
+              <div className="rounded-[var(--radius-lg)] border border-[var(--color-forest-border)] bg-[var(--color-forest)] p-6 text-[var(--color-white)] sm:p-7">
                 <Badge tone="inverse">Direct contact</Badge>
                 <h2 className="mt-2 text-[22px] font-bold">
                   Prefer to call or message right away?
@@ -63,9 +63,9 @@ export function ContactPage() {
                 <ul className="mt-6 space-y-4 text-[14px]">
                   <li className="flex items-start gap-3">
                     <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#6bbf9a]" aria-hidden="true" />
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-[var(--color-forest-text-muted)]">Phone</p>
-                      <a href={siteConfig.phoneHref} className="font-semibold hover:underline">
+                      <a href={siteConfig.phoneHref} className="break-words font-semibold hover:underline">
                         {siteConfig.phoneDisplay}
                       </a>
                     </div>
@@ -75,13 +75,13 @@ export function ContactPage() {
                       className="mt-0.5 h-4 w-4 shrink-0 text-[#6bbf9a]"
                       aria-hidden="true"
                     />
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-[var(--color-forest-text-muted)]">WhatsApp</p>
                       <a
                         href={buildWhatsAppHref('Hello PEST BUSTERS, I would like a quote.')}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-semibold hover:underline"
+                        className="break-words font-semibold hover:underline"
                       >
                         {siteConfig.whatsappDisplay}
                       </a>
@@ -89,25 +89,25 @@ export function ContactPage() {
                   </li>
                   <li className="flex items-start gap-3">
                     <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#6bbf9a]" aria-hidden="true" />
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-[var(--color-forest-text-muted)]">Email</p>
-                      <a href={siteConfig.emailHref} className="font-semibold hover:underline">
+                      <a href={siteConfig.emailHref} className="break-all font-semibold hover:underline sm:break-normal">
                         {siteConfig.emailDisplay}
                       </a>
                     </div>
                   </li>
                   <li className="flex items-start gap-3">
                     <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#6bbf9a]" aria-hidden="true" />
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-[var(--color-forest-text-muted)]">Office</p>
-                      <p className="font-semibold">{siteConfig.officeAddress}</p>
+                      <p className="break-words font-semibold">{siteConfig.officeAddress}</p>
                     </div>
                   </li>
                   <li className="flex items-start gap-3">
                     <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#6bbf9a]" aria-hidden="true" />
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-[var(--color-forest-text-muted)]">Hours</p>
-                      <p className="font-semibold">{siteConfig.workingHours}</p>
+                      <p className="break-words font-semibold">{siteConfig.workingHours}</p>
                     </div>
                   </li>
                 </ul>

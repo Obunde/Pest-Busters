@@ -261,7 +261,7 @@ export function InstantQuoteForm({
 
   if (submitted) {
     return (
-      <div className="rounded-[var(--radius-lg)] border border-[var(--color-border)] bg-[var(--color-white)] p-6 shadow-[var(--shadow-card)] md:p-8">
+      <div className="w-full max-w-full min-w-0 rounded-[var(--radius-lg)] border border-[var(--color-border)] bg-[var(--color-white)] p-5 shadow-[var(--shadow-card)] sm:p-6 md:p-8">
         <div className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-[var(--color-emerald-tint)] text-[var(--color-emerald)]">
           <CheckCircle2 className="h-6 w-6" aria-hidden="true" />
         </div>
@@ -273,7 +273,7 @@ export function InstantQuoteForm({
           below. Send it directly via WhatsApp or email to confirm availability.
         </BodyText>
 
-        <pre className="mt-5 overflow-x-auto whitespace-pre-wrap rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)] p-4 font-sans text-[14px] leading-[1.6] text-[var(--color-text)]">
+        <pre className="mt-5 max-w-full overflow-x-auto whitespace-pre-wrap break-words rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)] p-4 font-sans text-[14px] leading-[1.6] text-[var(--color-text)]">
           {composedMessage}
         </pre>
 
@@ -282,18 +282,18 @@ export function InstantQuoteForm({
             href={buildWhatsAppHref(composedMessage)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-[var(--radius-sm)] bg-[var(--color-emerald)] px-5 py-2.5 text-[14px] font-semibold text-[var(--color-white)] hover:bg-[var(--color-emerald-hover)]"
+            className="inline-flex min-h-[46px] max-w-full items-center justify-center gap-2 rounded-[var(--radius-sm)] bg-[var(--color-emerald)] px-5 py-2.5 text-center text-[14px] font-semibold text-[var(--color-white)] hover:bg-[var(--color-emerald-hover)]"
           >
-            <MessageCircle className="h-4 w-4" aria-hidden="true" />
+            <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>Send via WhatsApp</span>
           </a>
           <a
             href={`${siteConfig.emailHref}?subject=${encodeURIComponent(
               `Instant Quote Request — ${fullName}`
             )}&body=${encodeURIComponent(composedMessage)}`}
-            className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-[var(--radius-sm)] border border-[var(--color-border-strong)] bg-[var(--color-white)] px-5 py-2.5 text-[14px] font-semibold text-[var(--color-forest)] hover:bg-[var(--color-surface)]"
+            className="inline-flex min-h-[46px] max-w-full items-center justify-center gap-2 rounded-[var(--radius-sm)] border border-[var(--color-border-strong)] bg-[var(--color-white)] px-5 py-2.5 text-center text-[14px] font-semibold text-[var(--color-forest)] hover:bg-[var(--color-surface)]"
           >
-            <Mail className="h-4 w-4" aria-hidden="true" />
+            <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>Open in Email App</span>
           </a>
           <Button variant="ghost" onClick={() => setSubmitted(false)}>
@@ -308,7 +308,7 @@ export function InstantQuoteForm({
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="space-y-6 rounded-[var(--radius-lg)] border border-[var(--color-border)] bg-[var(--color-white)] p-6 shadow-[var(--shadow-card)] md:p-8"
+      className="w-full max-w-full min-w-0 space-y-6 rounded-[var(--radius-lg)] border border-[var(--color-border)] bg-[var(--color-white)] p-5 shadow-[var(--shadow-card)] sm:p-6 md:p-8"
     >
       <div>
         <Badge tone="emerald">Free instant estimate</Badge>
@@ -399,7 +399,7 @@ export function InstantQuoteForm({
                 type="button"
                 aria-pressed={active}
                 onClick={() => toggleService(svc.id)}
-                className={`min-h-[40px] cursor-pointer rounded-[var(--radius-sm)] border px-3.5 py-2 text-[13px] font-semibold transition-colors ${
+                className={`min-h-[40px] max-w-full cursor-pointer rounded-[var(--radius-sm)] border px-3.5 py-2 text-left text-[13px] font-semibold transition-colors ${
                   active
                     ? 'border-[var(--color-forest)] bg-[var(--color-forest)] text-[var(--color-white)]'
                     : 'border-[var(--color-border-strong)] bg-[var(--color-surface)] text-[var(--color-text)] hover:border-[var(--color-emerald)]'
@@ -586,7 +586,7 @@ export function InstantQuoteForm({
                   e.target.value as 'business-hours' | 'after-hours' | 'weekend'
                 )
               }
-              className="min-h-[40px] rounded-[var(--radius-sm)] border border-[var(--color-border-strong)] bg-[var(--color-white)] px-3 py-1.5 text-[13px] font-medium text-[var(--color-text)]"
+              className="min-h-[40px] w-full min-w-0 rounded-[var(--radius-sm)] border border-[var(--color-border-strong)] bg-[var(--color-white)] px-3 py-1.5 text-[13px] font-medium text-[var(--color-text)] sm:w-auto"
             >
               <option value="business-hours">Business hours</option>
               <option value="after-hours">After hours</option>
@@ -598,7 +598,7 @@ export function InstantQuoteForm({
 
       {/* LIVE QUOTE SUMMARY */}
       {selectedServices.length > 0 ? (
-        <div className="space-y-2 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface)] p-5 text-[14px]">
+        <div className="min-w-0 space-y-2 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface)] p-4 text-[14px] sm:p-5">
           <p className="text-[12px] font-semibold text-[var(--color-text-muted)]">
             Live estimate breakdown
           </p>
@@ -612,9 +612,9 @@ export function InstantQuoteForm({
           ) : (
             <div className="space-y-1.5 pt-1">
               {quote.lineItems.map((item) => (
-                <div key={item.label} className="flex items-center justify-between gap-4">
-                  <span className="text-[var(--color-text)]">{item.label}</span>
-                  <span className="tabular-nums-mono whitespace-nowrap font-semibold text-[var(--color-text)]">
+                <div key={item.label} className="flex items-start justify-between gap-3">
+                  <span className="min-w-0 break-words text-[var(--color-text)]">{item.label}</span>
+                  <span className="tabular-nums-mono shrink-0 whitespace-nowrap font-semibold text-[var(--color-text)]">
                     KES {item.amount.toLocaleString('en-KE')}
                   </span>
                 </div>
@@ -623,18 +623,18 @@ export function InstantQuoteForm({
           )}
 
           {quote.bundleDiscount > 0 ? (
-            <div className="flex items-center justify-between gap-4 text-[var(--color-emerald)]">
-              <span>10% multi-service discount</span>
-              <span className="tabular-nums-mono whitespace-nowrap font-semibold">
+            <div className="flex items-start justify-between gap-3 text-[var(--color-emerald)]">
+              <span className="min-w-0 break-words">10% multi-service discount</span>
+              <span className="tabular-nums-mono shrink-0 whitespace-nowrap font-semibold">
                 − KES {quote.bundleDiscount.toLocaleString('en-KE')}
               </span>
             </div>
           ) : null}
 
           {area.trim() ? (
-            <div className="flex items-center justify-between gap-4 text-[var(--color-text-muted)]">
-              <span>Travel ({quote.travelLabel})</span>
-              <span className="tabular-nums-mono whitespace-nowrap">
+            <div className="flex items-start justify-between gap-3 text-[var(--color-text-muted)]">
+              <span className="min-w-0 break-words">Travel ({quote.travelLabel})</span>
+              <span className="tabular-nums-mono shrink-0 whitespace-nowrap">
                 {quote.travelFee > 0
                   ? `KES ${quote.travelFee.toLocaleString('en-KE')}`
                   : 'KES 0'}
@@ -642,9 +642,9 @@ export function InstantQuoteForm({
             </div>
           ) : null}
 
-          <div className="flex items-center justify-between gap-4 border-t border-[var(--color-border-strong)] pt-3 text-[16px] font-bold text-[var(--color-forest)]">
-            <span>Estimated Total</span>
-            <span className="tabular-nums-mono whitespace-nowrap">
+          <div className="flex items-center justify-between gap-3 border-t border-[var(--color-border-strong)] pt-3 text-[16px] font-bold text-[var(--color-forest)]">
+            <span className="min-w-0">Estimated Total</span>
+            <span className="tabular-nums-mono shrink-0 whitespace-nowrap">
               KES {quote.total.toLocaleString('en-KE')}
             </span>
           </div>

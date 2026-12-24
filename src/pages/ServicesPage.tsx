@@ -121,7 +121,7 @@ export function ServicesPage() {
               className="mt-0.5 h-5 w-5 shrink-0 text-[var(--color-emerald)]"
               aria-hidden="true"
             />
-            <div>
+            <div className="min-w-0">
               <h3 className="text-[16px] font-bold text-[var(--color-text)]">
                 Planned Phase 2 expansion
               </h3>

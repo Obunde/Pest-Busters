@@ -49,9 +49,11 @@ export function AreasPage() {
                   </div>
                 </div>
 
-                <ul className="mt-5 grid grid-cols-2 gap-x-3 gap-y-2 text-[14px] text-[var(--color-text-muted)]">
+                <ul className="mt-5 grid grid-cols-1 gap-x-3 gap-y-2 text-[14px] text-[var(--color-text-muted)] min-[380px]:grid-cols-2">
                   {zone.estates.map((estate) => (
-                    <li key={estate}>{estate}</li>
+                    <li key={estate} className="min-w-0 break-words">
+                      {estate}
+                    </li>
                   ))}
                 </ul>
 

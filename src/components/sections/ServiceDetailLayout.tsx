@@ -52,7 +52,7 @@ export function ServiceDetailLayout({ service }: ServiceDetailLayoutProps) {
           </Link>
 
           <div className="mt-8 grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
-            <div className="lg:col-span-6">
+            <div className="min-w-0 lg:col-span-6">
               <Badge tone="inverse">{service.kicker}</Badge>
               <DisplayHeading inverse className="mt-3">
                 {service.title}
@@ -80,7 +80,7 @@ export function ServiceDetailLayout({ service }: ServiceDetailLayoutProps) {
               </div>
             </div>
 
-            <div className="lg:col-span-6">
+            <div className="min-w-0 lg:col-span-6">
               <ServiceIllustration
                 variant={service.illustration}
                 className="aspect-[16/10] w-full rounded-[var(--radius-lg)] shadow-[0_18px_40px_rgba(16,50,39,0.28)]"
@@ -248,9 +248,9 @@ export function ServiceDetailLayout({ service }: ServiceDetailLayoutProps) {
             </ButtonLink>
           </div>
 
-          <div className="mt-8 overflow-hidden rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-white)]">
-            <div className="overflow-x-auto">
-              <table className="w-full min-w-[520px] border-collapse text-left">
+          <div className="mt-8 w-full max-w-full min-w-0 overflow-hidden rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-white)]">
+            <div className="w-full max-w-full overflow-x-auto">
+              <table className="w-full min-w-[480px] border-collapse text-left">
                 <thead>
                   <tr className="border-b border-[var(--color-border)] bg-[var(--color-surface)]">
                     <th className="px-5 py-3.5 text-[13px] font-semibold text-[var(--color-text)]">

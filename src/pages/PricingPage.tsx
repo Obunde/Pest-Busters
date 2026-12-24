@@ -71,7 +71,7 @@ export function PricingPage() {
             </div>
 
             <div
-              className="inline-flex flex-wrap items-center gap-1 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-white)] p-1"
+              className="flex max-w-full flex-wrap items-center gap-1 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-white)] p-1 sm:inline-flex"
               role="tablist"
               aria-label="Filter pricing categories"
             >
@@ -107,7 +107,7 @@ export function PricingPage() {
       <section className="border-y border-[var(--color-border)] bg-[var(--color-white)]">
         <Container className="py-16 lg:py-20">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-7">
+            <div className="min-w-0 lg:col-span-7">
               <Badge tone="emerald">Optional estimator</Badge>
               <SectionHeading className="mt-2">
                 Build a rough booking estimate
@@ -152,10 +152,10 @@ export function PricingPage() {
               </div>
             </div>
 
-            <div className="lg:col-span-5">
-              <div className="sticky top-24 rounded-[var(--radius-lg)] border border-[var(--color-forest-border)] bg-[var(--color-forest)] p-7 text-[var(--color-white)]">
+            <div className="min-w-0 lg:col-span-5">
+              <div className="sticky top-24 rounded-[var(--radius-lg)] border border-[var(--color-forest-border)] bg-[var(--color-forest)] p-6 text-[var(--color-white)] sm:p-7">
                 <Badge tone="inverse">Estimated guide total</Badge>
-                <p className="tabular-nums-mono mt-3 text-[clamp(2rem,3.5vw,2.75rem)] font-bold">
+                <p className="tabular-nums-mono mt-3 break-words text-[clamp(2rem,3.5vw,2.75rem)] font-bold">
                   KES {estimatedTotal.toLocaleString('en-KE')}
                 </p>
                 <p className="mt-2 text-[13px] text-[var(--color-forest-text-muted)]">

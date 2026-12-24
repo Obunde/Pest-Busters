@@ -50,7 +50,7 @@ export function FaqsPage() {
             </div>
 
             <div
-              className="flex flex-wrap items-center gap-1 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)] p-1"
+              className="flex max-w-full flex-wrap items-center gap-1 rounded-[var(--radius-sm)] border border-[var(--color-border)] bg-[var(--color-surface)] p-1"
               role="tablist"
               aria-label="Filter FAQ categories"
             >

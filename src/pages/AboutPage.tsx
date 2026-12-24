@@ -84,9 +84,9 @@ export function AboutPage() {
         <Container className="py-16 lg:py-20">
           <div className="rounded-[var(--radius-lg)] border border-[var(--color-border-strong)] bg-[var(--color-white)] p-7 lg:p-10">
             <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
-              <div className="max-w-[68ch]">
+              <div className="min-w-0 max-w-[68ch]">
                 <div className="inline-flex items-center gap-2 text-[13px] font-semibold text-[var(--color-emerald)]">
-                  <ShieldAlert className="h-4 w-4" aria-hidden="true" />
+                  <ShieldAlert className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span>Licensing &amp; safety compliance</span>
                 </div>
                 <SectionHeading className="mt-2">
@@ -95,7 +95,7 @@ export function AboutPage() {
                 <BodyText className="mt-3">{siteConfig.complianceNotice}</BodyText>
               </div>
 
-              <div className="shrink-0 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface)] p-5 lg:w-[320px]">
+              <div className="w-full min-w-0 shrink-0 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface)] p-5 lg:w-[320px]">
                 <p className="text-[12px] font-semibold text-[var(--color-text-muted)]">
                   Compliance placeholders (update before launch)
                 </p>

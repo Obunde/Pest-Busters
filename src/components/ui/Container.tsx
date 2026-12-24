@@ -13,7 +13,7 @@ export function Container({
 }: ContainerProps) {
   return (
     <div
-      className={`mx-auto ${
+      className={`mx-auto max-w-full min-w-0 ${
         narrow
           ? 'w-[var(--container-width-narrow)]'
           : 'w-[var(--container-width)]'

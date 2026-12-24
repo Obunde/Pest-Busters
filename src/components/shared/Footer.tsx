@@ -45,23 +45,23 @@ export function Footer() {
           ))}
 
           {/* Contact Column */}
-          <div className="lg:col-span-2">
+          <div className="min-w-0 lg:col-span-2">
             <h3 className="text-[14px] font-semibold text-[var(--color-white)]">
               Contact
             </h3>
             <ul className="mt-4 space-y-2.5 text-[14px] text-[var(--color-charcoal-muted)]">
               <li>
-                <a href={siteConfig.phoneHref} className="hover:text-[var(--color-white)]">
+                <a href={siteConfig.phoneHref} className="break-words hover:text-[var(--color-white)]">
                   {siteConfig.phoneDisplay}
                 </a>
               </li>
               <li>
-                <a href={siteConfig.emailHref} className="hover:text-[var(--color-white)]">
+                <a href={siteConfig.emailHref} className="break-all hover:text-[var(--color-white)] sm:break-normal">
                   {siteConfig.emailDisplay}
                 </a>
               </li>
-              <li>{siteConfig.officeAddress}</li>
-              <li>{siteConfig.workingHours}</li>
+              <li className="break-words">{siteConfig.officeAddress}</li>
+              <li className="break-words">{siteConfig.workingHours}</li>
             </ul>
           </div>
         </div>

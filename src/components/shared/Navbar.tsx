@@ -42,23 +42,23 @@ export function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[var(--color-forest-border)]/70 bg-[var(--color-forest)]">
+    <header className="sticky top-0 z-40 w-full max-w-full border-b border-[var(--color-forest-border)]/70 bg-[var(--color-forest)]">
       <Container>
-        <div className="flex h-[var(--header-height)] items-center justify-between gap-8">
+        <div className="flex h-[var(--header-height)] w-full min-w-0 items-center justify-between gap-3 lg:gap-8">
           {/* Zone 1: Single-line Brand Wordmark */}
           <Link
             href="/"
-            className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap text-[16px] font-extrabold tracking-[0.06em] text-[var(--color-white)] hover:opacity-90"
+            className="inline-flex min-w-0 shrink items-center gap-2 whitespace-nowrap text-[15px] font-extrabold tracking-[0.06em] text-[var(--color-white)] hover:opacity-90 sm:text-[16px]"
             aria-label={`${siteConfig.brandName} home`}
           >
-            <ShieldCheck className="h-5 w-5 text-[#6bbf9a]" aria-hidden="true" />
-            <span>{siteConfig.brandName}</span>
+            <ShieldCheck className="h-5 w-5 shrink-0 text-[#6bbf9a]" aria-hidden="true" />
+            <span className="truncate">{siteConfig.brandName}</span>
           </Link>
 
-          {/* Zone 2: 5 Concise Single-Line Links */}
+          {/* Zone 2: 5 Concise Single-Line Links (desktop lg+ where 85% width fits all items comfortably) */}
           <nav
             aria-label="Primary navigation"
-            className="hidden items-center gap-7 md:flex"
+            className="hidden items-center gap-6 lg:flex xl:gap-7"
           >
             {primaryNavLinks.map((item) => {
               const active = isLinkActive(item.href);
@@ -85,12 +85,12 @@ export function Navbar() {
           </nav>
 
           {/* Zone 3: Single Primary Action + Mobile Menu Trigger */}
-          <div className="flex shrink-0 items-center gap-3">
+          <div className="flex shrink-0 items-center gap-2.5 sm:gap-3">
             <ButtonLink
               href="/contact"
               variant="primary"
               size="sm"
-              className="hidden sm:inline-flex"
+              className="hidden whitespace-nowrap sm:inline-flex"
             >
               Get a Free Quote
             </ButtonLink>
@@ -101,7 +101,7 @@ export function Navbar() {
               aria-expanded={mobileOpen}
               aria-controls="mobile-nav-drawer"
               aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius-sm)] border border-[var(--color-forest-border)] text-[var(--color-white)] hover:bg-[var(--color-forest-dark)] md:hidden"
+              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-[var(--radius-sm)] border border-[var(--color-forest-border)] text-[var(--color-white)] hover:bg-[var(--color-forest-dark)] lg:hidden"
             >
               {mobileOpen ? (
                 <X className="h-5 w-5" aria-hidden="true" />
@@ -117,7 +117,7 @@ export function Navbar() {
       {mobileOpen ? (
         <div
           id="mobile-nav-drawer"
-          className="border-t border-[var(--color-forest-border)] bg-[var(--color-forest-dark)] md:hidden"
+          className="max-h-[calc(100dvh-var(--header-height))] w-full max-w-full overflow-y-auto border-t border-[var(--color-forest-border)] bg-[var(--color-forest-dark)] lg:hidden"
         >
           <Container className="py-5">
             <nav aria-label="Mobile navigation" className="flex flex-col gap-1">

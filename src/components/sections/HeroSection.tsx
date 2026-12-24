@@ -29,7 +29,7 @@ export function HeroSection({
       <Container className={compact ? 'py-14 lg:py-20' : 'py-16 lg:py-24'}>
         {illustration ? (
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
-            <div className="lg:col-span-6">
+            <div className="min-w-0 lg:col-span-6">
               <Badge tone="inverse" className="uppercase tracking-[0.09em]">
                 {kicker}
               </Badge>
@@ -51,7 +51,7 @@ export function HeroSection({
               </div>
             </div>
 
-            <div className="lg:col-span-6">
+            <div className="min-w-0 lg:col-span-6">
               <ServiceIllustration
                 variant={illustration}
                 className="aspect-[4/3] w-full shadow-[0_18px_40px_rgba(16,50,39,0.28)] lg:aspect-[13/10]"
